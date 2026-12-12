@@ -771,16 +771,16 @@
    "verified": 60
   },
   "meta/uk_rate_check": {
-   "checkedAt": "2026-12-11T03:39:44Z",
+   "checkedAt": "2026-12-12T03:30:59Z",
    "note": "No change, 2027-Q1 rate 9.69 matches GOV.UK."
   },
   "meta/eu_live": {
-   "checkedAt": "2026-12-11T03:39:44Z",
+   "checkedAt": "2026-12-12T03:30:59Z",
    "high30": 90.29,
    "label": "Settlement\nThursday 3 December 2026",
    "low30": 81.18,
-   "price": 82.71,
-   "sourceUpdatedAt": "2026-12-11T03:38:00Z",
+   "price": 82.22,
+   "sourceUpdatedAt": "2026-12-12T02:51:00Z",
    "sourceUrl": "https://www.purelyenergy.co.uk/tools/carbon/eu-ets"
   },
   "meta/mills": {
