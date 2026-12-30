@@ -771,16 +771,16 @@
    "verified": 60
   },
   "meta/uk_rate_check": {
-   "checkedAt": "2026-12-29T18:10:08Z",
+   "checkedAt": "2026-12-30T22:34:14Z",
    "note": "Could not read the GOV.UK page; rate unchanged."
   },
   "meta/eu_live": {
-   "checkedAt": "2026-12-29T18:10:08Z",
+   "checkedAt": "2026-12-30T22:34:14Z",
    "high30": 87.25,
    "label": "Settlement\nThursday 3 December 2026",
    "low30": 79.99,
-   "price": 86.27,
-   "sourceUpdatedAt": "2026-12-29T18:07:00Z",
+   "price": 84.55,
+   "sourceUpdatedAt": "2026-12-30T22:34:00Z",
    "sourceUrl": "https://www.purelyenergy.co.uk/tools/carbon/eu-ets"
   },
   "meta/mills": {
